@@ -55,6 +55,8 @@ button.warn{border-color:#8b2020;background:#ffe6e6}
 @media (max-height:420px) and (orientation:landscape){.status{min-height:22px}.service{font-size:clamp(44px,14vh,105px)}.station{font-size:clamp(40px,13vh,100px)}.cars{font-size:clamp(75px,35vh,200px)}.menu{min-height:22%;font-size:clamp(16px,5vh,25px)}}
 
 /* ---- ここから TrainnaviLink 用に追加 ---- */
+/* 停車の表示は点滅させない（白地に黒文字のまま） */
+.stopping .stopfull{animation:none;background:#fff;color:#000}
 .lamps{display:inline-flex;gap:.35em;vertical-align:middle;margin-right:.6em}
 .lamp{width:.7em;height:.7em;border-radius:50%;background:#7a7c86;box-shadow:inset 0 -1px 2px #0005}
 .lamp.on{box-shadow:0 0 6px 2px var(--glow)}
